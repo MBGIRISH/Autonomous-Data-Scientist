@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+.env
+!.env.example
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.log
+
+# Artifacts / uploads (don't commit datasets or trained models)
+backend/uploads/
+backend/artifacts/
+uploads/
+artifacts/
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/node_modules/
+
+# Docker
+*.pid
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Alembic (don't commit auto-generated versions unless intentional)
+# backend/alembic/versions/*.py
+
+# Secrets
+*.pem
+*.key
+secrets/
